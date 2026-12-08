@@ -197,7 +197,7 @@ def hero(s: dict) -> None:
     px = w - 28 - box_w
     py = (h - len(rows) * line_h) / 2 + size
     ascii_rows = "".join(
-        f'<text x="{px}" y="{py + i * line_h:.1f}" class="mono a" font-size="{size:.2f}" fill="{MUTED}" '
+        f'<text x="{px}" y="{py + i * line_h:.1f}" class="mono a" font-size="{size:.2f}" fill="#b4c3d2" '
         f'xml:space="preserve" {anim("fade", .25, 0.9 + i * 0.018)}>{esc(row)}</text>'
         for i, row in enumerate(rows)
     )
