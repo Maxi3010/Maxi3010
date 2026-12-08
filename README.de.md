@@ -23,10 +23,11 @@ Am liebsten baue ich praktische Projekte, die Software Engineering, Enterprise-S
 
 ## Aktueller Fokus
 
-- SAP-Anwendungen und Integrationen mit ABAP Cloud, SAP BTP und SAP Integration Suite entwickeln
+- KI: agentenbasierte Entwicklungs-Workflows, MCP-Server und KI-gestützte Tools bauen
 - Portfolio-Projekte in Software Engineering, datengetriebenen Anwendungen, Analytics, Machine Learning und Webentwicklung bauen
 - Meine Skills in Python, SQL, Flask, ABAP, SAP BTP, Datenbanken, KI-Tools und Enterprise-Entwicklung ausbauen
 - Uni-, Portfolio- und Übungsprojekte zu sauberen, dokumentierten GitHub-Repos machen
+- SAP-Anwendungen und Integrationen mit ABAP Cloud, SAP BTP und SAP Integration Suite entwickeln
 - Business-Anforderungen in robuste technische Umsetzungen übersetzen
 
 ## Ausgewählte Projekte

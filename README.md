@@ -33,10 +33,11 @@ I like building practical projects that connect software engineering, enterprise
 
 ## Current Focus
 
-- Developing SAP applications and integrations with ABAP Cloud, SAP BTP, and SAP Integration Suite
+- Working with AI: building agent-based development workflows, MCP servers, and AI-assisted tools
 - Building portfolio projects in software engineering, data-driven applications, analytics, machine learning, and web development
 - Improving my skills in Python, SQL, Flask, ABAP, SAP BTP, databases, AI tools, and enterprise application development
 - Turning university, portfolio, and practice projects into clean, documented GitHub repositories
+- Developing SAP applications and integrations with ABAP Cloud, SAP BTP, and SAP Integration Suite
 - Connecting business requirements with robust technical implementation
 
 ## Featured Projects
