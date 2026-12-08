@@ -1,5 +1,7 @@
 # Hey there, I'm Maximilian
 
+**English** · [Deutsch](README.de.md)
+
 I'm a SAP Developer Trainee at Phoron Consulting based in Vienna and an Informatics graduate from IMC Krems.
 
 I like building practical projects that connect software engineering, enterprise systems, data, and real-world business requirements. My background combines computer science fundamentals with hands-on experience in Data Warehouse & Business Intelligence, SQL, ETL processes, analytics, data quality, logistics, and technical business workflows.
