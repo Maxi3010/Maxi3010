@@ -27,7 +27,7 @@
 
 ## About
 
-I'm a SAP Developer Trainee at Phoron Consulting based in Vienna and an Informatics graduate from IMC Krems.
+I'm a developer based in Vienna and an Informatics graduate from IMC Krems. I work across software engineering, data and SAP, and I'm currently a trainee at Phoron Consulting.
 
 I like building practical projects that connect software engineering, enterprise systems, data, and real-world business requirements. My background combines computer science fundamentals with hands-on experience in Data Warehouse & Business Intelligence, SQL, ETL processes, analytics, data quality, logistics, and technical business workflows.
 

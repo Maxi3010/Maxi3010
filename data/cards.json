@@ -1,14 +1,14 @@
 {
   "user": "Maxi3010",
   "name": "Maximilian Knapp",
-  "subtitle": "SAP Developer · ABAP Cloud, BTP & Integration Suite",
+  "subtitle": "Developer · Software, Data & SAP",
   "location": "Based in Vienna, Austria",
   "tiles": [
     {
       "id": "nerd",
       "label": "SIDE 01",
       "title": "NERD",
-      "text": "ABAP Cloud, SAP BTP, Integration Suite. Data & BI, Python and AI workflows.",
+      "text": "Software engineering, Python, SQL and data. SAP BTP, ABAP and AI workflows.",
       "cta": "Projects",
       "color": "#3fd3e8",
       "bg": "#0b1a1f",

@@ -17,7 +17,7 @@
 
 ## Über mich
 
-Ich bin SAP Developer Trainee bei Phoron Consulting in Wien und habe Informatik an der IMC Krems studiert.
+Ich bin Developer in Wien und habe Informatik an der IMC Krems studiert. Ich arbeite in Software Engineering, Daten und SAP, derzeit als Trainee bei Phoron Consulting.
 
 Am liebsten baue ich praktische Projekte, die Software Engineering, Enterprise-Systeme, Daten und echte Business-Anforderungen zusammenbringen. Mein Hintergrund verbindet Informatik-Grundlagen mit Praxis in Data Warehouse & Business Intelligence, SQL, ETL-Prozessen, Analytics, Datenqualität, Logistik und technischen Geschäftsprozessen.
 
