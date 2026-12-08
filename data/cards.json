@@ -1,0 +1,70 @@
+{
+  "user": "Maxi3010",
+  "name": "Maximilian Knapp",
+  "subtitle": "SAP Developer · ABAP Cloud, BTP & Integration Suite",
+  "location": "Based in Vienna, Austria",
+  "tiles": [
+    {
+      "id": "nerd",
+      "label": "SIDE 01",
+      "title": "NERD",
+      "text": "ABAP Cloud, SAP BTP, Integration Suite. Data & BI, Python and AI workflows.",
+      "cta": "Projects",
+      "color": "#3fd3e8",
+      "bg": "#0b1a1f",
+      "border": "#1d4a54",
+      "muted": "#b6c4d2",
+      "url": "https://github.com/Maxi3010?tab=repositories"
+    },
+    {
+      "id": "musician",
+      "label": "SIDE 02",
+      "title": "MUSICIAN",
+      "text": "Guitar in a rock band. Teamwork, just louder.",
+      "cta": "More",
+      "color": "#f2a33a",
+      "bg": "#1f1709",
+      "border": "#5a3f12",
+      "muted": "#cdbfa8",
+      "url": "#a-bit-more-about-me"
+    },
+    {
+      "id": "athlete",
+      "label": "SIDE 03",
+      "title": "ATHLETE",
+      "text": "American football and the gym. Discipline you can see in the code.",
+      "cta": "More",
+      "color": "#f2776c",
+      "bg": "#1f0f0e",
+      "border": "#5c2420",
+      "muted": "#d1b3af",
+      "url": "#a-bit-more-about-me"
+    }
+  ],
+  "repos": [
+    {
+      "name": "ai-workflow",
+      "lang": "Markdown",
+      "desc": "How I work with AI: one orchestrator, several agents in parallel.",
+      "url": "https://github.com/Maxi3010/ai-workflow"
+    },
+    {
+      "name": "flask_cs50",
+      "lang": "Python",
+      "desc": "Flask practice project: routing, Jinja, sessions, SQLite and JSON endpoints.",
+      "url": "https://github.com/Maxi3010/flask_cs50"
+    },
+    {
+      "name": "credit-risk-xai",
+      "lang": "Python",
+      "desc": "Bachelor thesis: XGBoost vs. logistic regression, explained with SHAP.",
+      "url": "https://github.com/Maxi3010?tab=repositories"
+    },
+    {
+      "name": "omnicopy",
+      "lang": "Python",
+      "desc": "REST backend built with FastAPI, SQLModel and SQLite.",
+      "url": "https://github.com/Maxi3010?tab=repositories"
+    }
+  ]
+}

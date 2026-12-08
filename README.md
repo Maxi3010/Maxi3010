@@ -1,4 +1,31 @@
-# Hey there, I'm Maximilian
+<!-- Cards are rendered by scripts/render_readme_cards.py and refreshed daily by .github/workflows/readme-cards.yml -->
+<p align="center">
+  <img src="./cards/hero.svg" width="100%" alt="Maximilian Knapp: three sides, one person" />
+</p>
+<p align="center">
+  <img src="./cards/graph.svg" width="100%" alt="Contribution graph of the last year" />
+</p>
+<p align="center">
+  <img src="./cards/months.svg" width="100%" alt="Contributions per month with streak stats" />
+</p>
+<p align="center">
+  <a href="https://github.com/Maxi3010?tab=repositories"><img src="./cards/tile-nerd.svg" width="32.5%" alt="Nerd" /></a>
+  <a href="#a-bit-more-about-me"><img src="./cards/tile-musician.svg" width="32.5%" alt="Musician" /></a>
+  <a href="#a-bit-more-about-me"><img src="./cards/tile-athlete.svg" width="32.5%" alt="Athlete" /></a>
+</p>
+<p align="center">
+  <img src="./cards/heading-repos.svg" width="100%" alt="Currently building" />
+</p>
+<p align="center">
+  <a href="https://github.com/Maxi3010/ai-workflow"><img src="./cards/repo-1.svg" width="49%" alt="ai-workflow" /></a>
+  <a href="https://github.com/Maxi3010/flask_cs50"><img src="./cards/repo-2.svg" width="49%" alt="flask_cs50" /></a>
+  <a href="https://github.com/Maxi3010?tab=repositories"><img src="./cards/repo-3.svg" width="49%" alt="credit-risk-xai" /></a>
+  <a href="https://github.com/Maxi3010?tab=repositories"><img src="./cards/repo-4.svg" width="49%" alt="omnicopy" /></a>
+</p>
+
+<p align="center"><sub><b>English</b> · <a href="./README.de.md">Deutsch</a></sub></p>
+
+## About
 
 I'm a SAP Developer Trainee at Phoron Consulting based in Vienna and an Informatics graduate from IMC Krems.
 
@@ -58,7 +85,7 @@ I like building practical projects that connect software engineering, enterprise
 ## A Bit More About Me
 
 - Interested in cars, tuning, and automotive technology
-- Training in the gym is part of my routine
+- Training in the gym is part of my routine, and I play American football
 - I play guitar in a rock band
 - I value teamwork through music, volunteering, and sports
 - I enjoy building things that work: code, dashboards, systems, and useful experiments
